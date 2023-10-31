@@ -3,7 +3,9 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.7.34024.191
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "MuTian.Sky.Core", "MuTian.Sky.Core.csproj", "{F407FECC-7C36-457A-856C-BA0F5F3BAF7D}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "MuTian.Sky.Core", "MuTian.Sky.Core\MuTian.Sky.Core.csproj", "{6C3104C4-05E0-4017-80D3-00D2E14CA4BF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MuTian.Sky.Core.Test", "MuTian.Sky.Core.Test\MuTian.Sky.Core.Test.csproj", "{AAF5B77B-302D-4F9B-A1AE-BC56FF050787}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -11,10 +13,14 @@ Global
 		Release|Any CPU = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
-		{F407FECC-7C36-457A-856C-BA0F5F3BAF7D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{F407FECC-7C36-457A-856C-BA0F5F3BAF7D}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{F407FECC-7C36-457A-856C-BA0F5F3BAF7D}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{F407FECC-7C36-457A-856C-BA0F5F3BAF7D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6C3104C4-05E0-4017-80D3-00D2E14CA4BF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6C3104C4-05E0-4017-80D3-00D2E14CA4BF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6C3104C4-05E0-4017-80D3-00D2E14CA4BF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6C3104C4-05E0-4017-80D3-00D2E14CA4BF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AAF5B77B-302D-4F9B-A1AE-BC56FF050787}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AAF5B77B-302D-4F9B-A1AE-BC56FF050787}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AAF5B77B-302D-4F9B-A1AE-BC56FF050787}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AAF5B77B-302D-4F9B-A1AE-BC56FF050787}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
