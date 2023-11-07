@@ -1,15 +1,4 @@
 ﻿using Autofac;
-using Autofac.Core;
-using Autofac.Extensions.DependencyInjection;
-using Microsoft.AspNetCore.Builder;
-using Microsoft.Extensions.DependencyInjection;
-using Microsoft.Extensions.Hosting;
-using MuTian.Sky.Core.Extensions;
-using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 
 namespace MuTian.Sky.Core.Test
 {
@@ -19,9 +8,8 @@ namespace MuTian.Sky.Core.Test
         public void AddAutomaticInjectionModuleTest()
         {
             IContainer container;
-            ServiceCollection services = new ServiceCollection();
             ContainerBuilder builder = new ContainerBuilder();
-            services.AddAutomaticInjectionModule(builder);
+            builder.RegisterModule<MuTianAutomaticInjectionModule>();
 
             container = builder.Build();
 
