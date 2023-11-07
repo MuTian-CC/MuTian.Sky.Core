@@ -2,7 +2,7 @@
 
 namespace MuTian.Sky.Core.Test
 {
-    public class AutofacServiceCollectionExtensionTest
+    public class MuTianAutomaticInjectionModuleTest
     {
         [Fact]
         public void AddAutomaticInjectionModuleTest()
